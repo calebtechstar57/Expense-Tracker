@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Expense Track</title>
+  <style>
+    /* body {
+      font-family: "Poppins", sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .container {
+      border: blue 1px solid;
+      padding: 50px;
+
+    }
+
+    .expense-display {
+      overflow-y: scroll;
+      height: 45vh;
+    } */
+  </style>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="container">
+    <h2>Expense Tracker</h2>
+    <input type="text" placeholder="Expense" id="expense-name">
+    <input type="text" placeholder="Amount" id="expense-amount">
+    <select name="Currency" id="">
+      <option value="dollar">Dollar</option>
+      <option value="naira">Naira</option>
+    </select>
+    <button id="btn">Add</button>
+    <div class="result-box">
+      <div class="expense-display">
+
+      </div>
+      <div class="total-display-cont">
+        <h2 class="total-display">Total: #2500</h2>
+      </div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+
+</html>
